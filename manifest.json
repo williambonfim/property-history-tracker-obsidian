@@ -1,0 +1,9 @@
+{
+	"id": "property-history-tracker",
+	"name": "Property History Tracker",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Tracks changes to a note property and logs the new value in the note body.",
+	"author": "W. Bonfim",
+	"isDesktopOnly": false
+}
